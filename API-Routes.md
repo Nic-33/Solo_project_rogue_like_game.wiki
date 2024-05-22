@@ -22,5 +22,5 @@
 ## User Info
 
 * GET `/api/info/:user_id`
-* POST `/api/info/
+* POST `/api/info`
 * PUT `/api/info/:user_id`
