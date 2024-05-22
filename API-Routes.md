@@ -18,3 +18,9 @@
 * POST `/api/inv`
 * PUT `/api/inv/:id`
 * DELETE `/api/inv/:id`
+
+## User Info
+
+* GET `/api/info/:user_id`
+* POST `/api/info/
+* PUT `/api/info/:user_id`
