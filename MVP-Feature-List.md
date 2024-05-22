@@ -7,3 +7,22 @@
 
 ## A registered user has access to the following:
 
+## User Runs
+
+* View unfinished runs
+* Continue previously started runs
+* Create new runs
+* Delete started but not complete runs
+
+## Useable item Inventory 
+
+* View items that are currently in inventory
+* purchase items from shops
+* use Items during combat
+* drop items when items are taking up to much room
+
+## BONUS: Multiply levels with different themes and enemies
+
+## BONUS: Different Characters to pick From with different movesets and abilities
+
+## BONUS: PVP combat for player to be able to compete against each other
