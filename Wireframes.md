@@ -12,7 +12,7 @@
 
 ## Post Battle Page
 
-## Character info Page
+## Player info Page
 
 ## Continue run Page
 
