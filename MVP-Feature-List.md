@@ -9,32 +9,32 @@
 
 ## User Runs
 
-* View unfinished runs
-* Continue previously started runs
-* Create new runs
-* Delete started but not complete runs
+* View unfinished runs (GET)
+* Continue previously started runs (PUT)
+* Create new runs (POST)
+* Delete started but not complete runs (DELETE)
 
 ## User Useable item Inventory 
 
-* View items that are currently in inventory
-* purchase items from shops
-* use Items during combat
-* drop items when items are taking up to much room
+* View items that are currently in inventory (GET)
+* purchase items from shops (PUT/POST)
+* use Items during combat (DELETE)
+* drop items when items are taking up to much room (DELETE)
 * Bring useable items with you on different runs
 
 ## Character Equippable Gear
 
-* View items that are equipped to a character
-* collect new items from battle or purchasable from a shop
-* drop items when items are taking up to much room
-* Change items that are equipped with ones that aren't
+* View items that are equipped to a character (GET)
+* collect new items from battle or purchasable from a shop (PUT/POST)
+* drop items when items are taking up to much room (DELETE)
+* Change items that are equipped with ones that aren't (PUT/POST)
 
 ## Character Inventory
 
-* view gear that is in the inventory for the individual character
-* collect new items from battle or purchasable from a shop
-* drop items when items are taking up to much room
-* Change items that aren't equipped with once that are
+* view gear that is in the inventory for the individual character (GET)
+* collect new items from battle or purchasable from a shop (PUT/POST)
+* drop items when items are taking up to much room (DELETE)
+* Change items that aren't equipped with once that are (PUT/POST)
 
 ## BONUS: Multiply levels with different themes and enemies
 
