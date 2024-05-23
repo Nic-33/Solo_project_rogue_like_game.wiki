@@ -18,6 +18,6 @@
 
 ## Continue run Page
 
-## Landing Pa
+## Landing Page
 ![Landing Page](https://github.com/Nic-33/Solo_project_rogue_like_game/assets/134175675/b403f5ee-c0ff-4710-bc29-7e90579502d4)
-ge
+
