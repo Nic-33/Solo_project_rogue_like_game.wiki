@@ -17,6 +17,7 @@
 ![Info Drop Down](https://github.com/Nic-33/Solo_project_rogue_like_game/assets/134175675/a5ffbe3d-15a7-4624-b306-0098e07d85d0)
 
 ## Continue run Page
+![image](https://github.com/Nic-33/Solo_project_rogue_like_game/assets/134175675/e49680d9-fa58-4a65-a7f3-7c1f7e1d07a8)
 
 ## Landing Page
 ![Landing Page](https://github.com/Nic-33/Solo_project_rogue_like_game/assets/134175675/b403f5ee-c0ff-4710-bc29-7e90579502d4)
