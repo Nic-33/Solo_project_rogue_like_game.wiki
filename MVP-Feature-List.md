@@ -20,6 +20,7 @@
 * purchase items from shops
 * use Items during combat
 * drop items when items are taking up to much room
+* Bring useable items with you on different runs
 
 ## Equippable Gear
 
