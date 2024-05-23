@@ -6,3 +6,14 @@
 
 ## Inventory Page
 ![Inventory Page](https://github.com/Nic-33/Solo_project_rogue_like_game/assets/134175675/c7252b24-ade5-48ba-afa5-fe7f342c9cbb)
+
+## Ability Menu
+![Ability menu](https://github.com/Nic-33/Solo_project_rogue_like_game/assets/134175675/a86aa645-4949-4d18-bc37-e6af6d750ba1)
+
+## Post Battle Page
+
+## Character info Page
+
+## Continue run Page
+
+## New Run Page
