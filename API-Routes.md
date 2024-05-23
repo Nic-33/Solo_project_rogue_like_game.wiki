@@ -10,7 +10,7 @@
 * GET `/api/gear/:char_id`
 * POST `/api/gear`
 * PUT `/api/gear/:char_id`
-* DELETE `/api/gear/:char_id
+* DELETE `/api/gear/:char_id`
 
 ## Character
 
