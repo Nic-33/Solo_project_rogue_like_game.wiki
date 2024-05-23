@@ -28,7 +28,7 @@
 * drop items when items are taking up to much room
 * Change items that are equipped with ones that aren't
 
-## inventory
+## Inventory
 
 * view gear that is in the inventory
 * collect new items from battle or purchasable from a shop
