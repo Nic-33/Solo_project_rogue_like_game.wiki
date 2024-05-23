@@ -11,6 +11,7 @@
 ![Ability menu](https://github.com/Nic-33/Solo_project_rogue_like_game/assets/134175675/a86aa645-4949-4d18-bc37-e6af6d750ba1)
 
 ## Post Battle Page
+![Post Battle Page](https://github.com/Nic-33/Solo_project_rogue_like_game/assets/134175675/658d4319-d97c-4d79-b97e-3c1dfb619210)
 
 ## Player info Page
 
