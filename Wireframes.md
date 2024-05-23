@@ -13,8 +13,11 @@
 ## Post Battle Page
 ![Post Battle Page](https://github.com/Nic-33/Solo_project_rogue_like_game/assets/134175675/658d4319-d97c-4d79-b97e-3c1dfb619210)
 
-## Player info Page
+## Player info Drop Down
+![Info Drop Down](https://github.com/Nic-33/Solo_project_rogue_like_game/assets/134175675/a5ffbe3d-15a7-4624-b306-0098e07d85d0)
 
 ## Continue run Page
 
-## New Run Page
+## Landing Pa
+![Landing Page](https://github.com/Nic-33/Solo_project_rogue_like_game/assets/134175675/b403f5ee-c0ff-4710-bc29-7e90579502d4)
+ge
