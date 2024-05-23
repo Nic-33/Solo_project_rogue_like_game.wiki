@@ -21,6 +21,18 @@
 * use Items during combat
 * drop items when items are taking up to much room
 
+## Equippable Gear
+
+* View items that are equipped to a character
+* collect new items from battle or purchasable from a shop
+* Change items that are equipped
+
+## inventory
+
+* view gear that is in the inventory
+* collect new items from battle or purchasable from a shop
+* Change items that are equipped
+
 ## BONUS: Multiply levels with different themes and enemies
 
 ## BONUS: Different Characters to pick From with different movesets and abilities
