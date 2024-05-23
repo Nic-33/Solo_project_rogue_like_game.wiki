@@ -19,19 +19,19 @@
 * PUT `/api/char/:id`
 * DELETE `/api/char/:id`
 
-## Inventory
+## Character Inventory
 
 * GET `/api/inv/:char_id`
 * POST `/api/inv/`
 * PUT `/api/inv/:char_id`
 * DELETE `/api/inv/:char_id`
 
-## Useable Inventory
+## User Useable Item Inventory
 
-* GET `/api/inv/:id`
-* POST `/api/inv`
-* PUT `/api/inv/:id`
-* DELETE `/api/inv/:id`
+* GET `/api/use_inv/:id`
+* POST `/api/use_inv`
+* PUT `/api/use_inv/:id`
+* DELETE `/api/use_inv/:id`
 
 ## User Info
 
