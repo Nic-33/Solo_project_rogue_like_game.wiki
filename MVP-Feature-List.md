@@ -14,7 +14,7 @@
 * Create new runs
 * Delete started but not complete runs
 
-## Useable item Inventory 
+## User Useable item Inventory 
 
 * View items that are currently in inventory
 * purchase items from shops
@@ -22,16 +22,16 @@
 * drop items when items are taking up to much room
 * Bring useable items with you on different runs
 
-## Equippable Gear
+## Character Equippable Gear
 
 * View items that are equipped to a character
 * collect new items from battle or purchasable from a shop
 * drop items when items are taking up to much room
 * Change items that are equipped with ones that aren't
 
-## Inventory
+## Character Inventory
 
-* view gear that is in the inventory
+* view gear that is in the inventory for the individual character
 * collect new items from battle or purchasable from a shop
 * drop items when items are taking up to much room
 * Change items that aren't equipped with once that are
