@@ -21,10 +21,10 @@
 
 ## Inventory
 
-* GET `/api/inv/:char_id
-* POST `/api/inv/
-* PUT `/api/inv/:char_id
-* DELETE `/api/inv/:char_id
+* GET `/api/inv/:char_id`
+* POST `/api/inv/`
+* PUT `/api/inv/:char_id`
+* DELETE `/api/inv/:char_id`
 
 ## Useable Inventory
 
