@@ -1,6 +1,7 @@
 ## Run
 
 * GET `/api/run/:id`
+* GET `/api/run
 * POST `/api/run`
 * PUT `/api/run/:id`
 * DELETE `/api/run/:id`
